@@ -1,0 +1,9 @@
+<div>
+  <h1>Cats App</h1>
+  <nav *ngIf="authService.isLoggedIn()">
+    <a routerLink="/cats">Кошки</a> |
+    <a routerLink="/chat">Сообщения</a> |
+    <button (click)="logout()">Выйти</button>
+  </nav>
+  <router-outlet></router-outlet>
+</div>

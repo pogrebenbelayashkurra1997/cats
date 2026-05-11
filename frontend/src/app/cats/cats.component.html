@@ -1,0 +1,14 @@
+<div>
+  <h1>Мои кошки</h1>
+  <button (click)="addCat()">Добавить кошку</button>
+
+  <ul *ngIf="cats.length > 0">
+    <li *ngFor="let cat of cats">
+      {{ cat.name }} - {{ cat.age }} лет, {{ cat.breed }}, шерсть: {{ cat.hair_length }}
+      <button (click)="editCat(cat)">Редактировать</button>
+      <button (click)="deleteCat(cat)">Удалить</button>
+    </li>
+  </ul>
+
+  <p *ngIf="cats.length === 0">У вас пока нет кошек. Добавьте первую!</p>
+</div>

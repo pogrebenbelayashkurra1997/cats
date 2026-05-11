@@ -1,0 +1,22 @@
+.cats-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.cats-table {
+  width: 100%;
+}
+
+.no-cats {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
